@@ -1,0 +1,76 @@
+/* WordPress ERP — public shortcodes */
+.werp-public {
+	--werp-ink: #1c2430;
+	--werp-muted: #5b6775;
+	--werp-line: #d8dee6;
+	--werp-accent: #0f6e56;
+	color: var(--werp-ink);
+	font-family: "Source Serif 4", "Iowan Old Style", "Palatino Linotype", Palatino, serif;
+	margin: 1.5rem 0;
+}
+
+.werp-public table {
+	width: 100%;
+	border-collapse: collapse;
+	margin: 1rem 0;
+}
+
+.werp-public th,
+.werp-public td {
+	padding: 0.65rem 0.5rem;
+	border-bottom: 1px solid var(--werp-line);
+	text-align: left;
+}
+
+.werp-public th {
+	font-size: 0.8rem;
+	text-transform: uppercase;
+	letter-spacing: 0.04em;
+	color: var(--werp-muted);
+}
+
+.werp-invoice {
+	border: 1px solid var(--werp-line);
+	border-radius: 12px;
+	padding: 1.5rem;
+	background:
+		radial-gradient(circle at top right, rgba(15, 110, 86, 0.08), transparent 40%),
+		linear-gradient(180deg, #fff, #f7faf8);
+}
+
+.werp-invoice__head {
+	display: flex;
+	justify-content: space-between;
+	gap: 1rem;
+	margin-bottom: 1.25rem;
+	padding-bottom: 1rem;
+	border-bottom: 1px solid var(--werp-line);
+}
+
+.werp-invoice__brand {
+	font-size: 1.5rem;
+	font-weight: 700;
+	color: var(--werp-accent);
+}
+
+.werp-invoice__totals {
+	margin-left: auto;
+	width: min(240px, 100%);
+	display: grid;
+	gap: 0.4rem;
+}
+
+.werp-invoice__totals > div {
+	display: flex;
+	justify-content: space-between;
+}
+
+.werp-invoice__grand {
+	font-weight: 700;
+	border-top: 1px solid var(--werp-line);
+	padding-top: 0.4rem;
+}
+
+.werp-notice {
+	color: var(--werp-muted);
+}
